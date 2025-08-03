@@ -1,0 +1,31 @@
+From: Workshop Author <workshop@example.com>
+Date: Mon, 1 Jan 2024 00:00:00 +0000
+Subject: [PATCH] Add workshop driver source code
+
+Upstream-Status: Inappropriate [workshop demo driver]
+
+diff --git a/drivers/misc/workshop-driver.c b/drivers/misc/workshop-driver.c
+new file mode 100644
+index 000000..123456
+--- /dev/null
++++ b/drivers/misc/workshop-driver.c
+@@ -0,0 +1,19 @@
++#include <linux/module.h>
++#include <linux/kernel.h>
++#include <linux/init.h>
++
++static int __init workshop_init(void)
++{
++	pr_info("Workshop driver loaded\n");
++	return 0;
++}
++
++static void __exit workshop_exit(void)
++{
++	pr_info("Workshop driver unloaded\n");
++}
++
++module_init(workshop_init);
++module_exit(workshop_exit);
++MODULE_LICENSE("GPL");
++MODULE_DESCRIPTION("Workshop Demo Driver");

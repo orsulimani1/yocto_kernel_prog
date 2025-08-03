@@ -1,0 +1,13 @@
+build/cache/bb_codeparser.dat
+build/cache/bb_persist_data.sqlite3
+build/cache/bb_unihashes.dat
+build/cache/hashserv.db
+build/cache/local_file_checksum_cache.dat
+build/cache/sanity_info
+build/downloads/**
+build/sstate-cache/**
+build/tmp/**
+build/bitbake-cookerdaemon.log
+build/bitbake.lock
+build/build.log
+build/out.log

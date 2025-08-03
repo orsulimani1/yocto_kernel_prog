@@ -1,0 +1,14 @@
+From: Workshop Author <workshop@example.com>
+Date: Mon, 1 Jan 2024 00:00:00 +0000
+Subject: [PATCH 2/2] Add workshop driver Makefile entry
+
+Upstream-Status: Inappropriate [workshop demo driver]
+
+diff --git a/drivers/misc/Makefile b/drivers/misc/Makefile
+index abcdef..123456 100644
+--- a/drivers/misc/Makefile
++++ b/drivers/misc/Makefile
+@@ -67,3 +67,4 @@ obj-$(CONFIG_TMR_INJECT)	+= xilinx_tmr_inject.o
+ obj-$(CONFIG_TPS6594_ESM)	+= tps6594-esm.o
+ obj-$(CONFIG_TPS6594_PFSM)	+= tps6594-pfsm.o
++obj-$(CONFIG_WORKSHOP_DRIVER)	+= workshop-driver.o
